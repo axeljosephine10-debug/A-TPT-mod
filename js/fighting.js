@@ -6,10 +6,10 @@ addLayer("f", {
     startData() { return {
         unlocked: false,
 		points: new Decimal(0),
-    damage: new Decimal(1),
-    enemyHP: new Decimal(100),
+    damage: new Decimal(10000),
+    enemyHP: new Decimal(1),
     coins: new Decimal(0),
-    enemyStartHP: new Decimal(100),
+    enemyStartHP: new Decimal(1),
     stage: new Decimal(0),
     coinGet: new Decimal(0),
     bulkStage: new Decimal(1)
